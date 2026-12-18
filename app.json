@@ -1,0 +1,31 @@
+{
+  "expo": {
+    "name": "Printopia",
+    "slug": "printopia",
+    "scheme": "printopia",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "bundleIdentifier": "ke.co.printopia.app",
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "ke.co.printopia.app"
+    },
+    "web": {
+      "output": "static",
+      "favicon": "./assets/mark.png"
+    },
+    "plugins": [
+      "expo-router",
+      ["expo-splash-screen", {
+        "image": "./assets/mark.png",
+        "imageWidth": 84,
+        "backgroundColor": "#edf4fd"
+      }]
+    ],
+    "experiments": { "typedRoutes": true }
+  }
+}
